@@ -1,5 +1,5 @@
 // LUMEN · The Mouth — bootstrap, stereo renderer, post chain, input, timeline
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js';
+import * as THREE from './three.module.js';
 import { buildWorld } from './world.js';
 import { QUAD_VERT, BRIGHT_FRAG, BLUR_FRAG, COMPOSITE_FRAG } from './shaders.js';
 
